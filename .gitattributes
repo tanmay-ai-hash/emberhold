@@ -1,0 +1,13 @@
+* text=auto
+*.bat text eol=crlf
+*.gd text eol=lf
+*.py text eol=lf
+*.res binary
+*.wav binary
+*.png binary
+*.jpg binary
+*.webp binary
+*.mp4 binary
+# Recorded test games, not source code
+game/tests/runs.json linguist-generated
+game/tests/oldmap.json linguist-generated

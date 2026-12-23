@@ -1,0 +1,33 @@
+<!doctype html>
+<meta charset="utf-8"><title>Emberhold headless tests</title>
+<pre id="out">Running...</pre>
+<script src="../js/data.js"></script><script src="../js/sim.js"></script><script src="../js/events.js"></script><script src="bot.js"></script>
+<script>
+setTimeout(() => {
+  const lines = [], ok = (n, c) => lines.push((c ? 'PASS ' : 'FAIL ') + n);
+  // Rules
+  const S = EH.newGame(1);
+  ok('80 people, 3 hearts', S.p.length === 80 && S.res.hearts === 3);
+  ok('all resource sites on distinct floor tiles', new Set(S.nodes.map((n) => EH.key(n.q, n.r))).size === S.nodes.length);
+  EH.choose(S, 0);
+  const free = [...EH.map.tiles.values()].filter((t) => EH.canPlace(S, 'tent', t.q, t.r).ok);
+  const w = S.res.wood; EH.build(S, 'tent', free[0].q, free[0].r);
+  ok('building costs timber', S.res.wood === w - 10);
+  ok('no building twice on a tile', !EH.build(S, 'tent', free[0].q, free[0].r).ok);
+  ok('locked building refused', !EH.build(S, 'drill', 0, 0).ok);
+  EH.sign(S, 'soup'); ok('opposed law is closed', EH.lawState(S, 'sawdust') === 'closed');
+  ok('second law must wait', !EH.sign(S, 'song').ok);
+  const J = JSON.parse(JSON.stringify(S)); for (let i = 0; i < 500; i++) { for (const X of [S, J]) { while (X.queue.length) EH.choose(X, 0); EH.tick(X); } }
+  ok('save and reload plays on identically', JSON.stringify(S) === JSON.stringify(J));
+  ok('temperature on day 20 is below -100', EH.tempAt(S, 19 * 24 + 12) < -100);
+  // Balance
+  const seeds = [1, 2, 3, 4, 5, 6];
+  for (const b of ['idle', 'basic', 'good']) {
+    const R = seeds.map((s) => EH.bot.run(b, s));
+    lines.push(`${b}: ${R.filter((r) => r.win).length}/${R.length} wins | ` + R.map((r) => `d${r.day} pop${r.pop} dead${r.dead} h${r.hope} x${r.disc}`).join(' ; '));
+    if (b === 'idle' || b === 'basic') ok(b + ' play loses', R.every((r) => !r.win));
+    else ok('careful play usually wins', R.filter((r) => r.win).length >= 4);
+  }
+  document.getElementById('out').textContent = lines.join('\n');
+}, 30);
+</script>

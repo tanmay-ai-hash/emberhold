@@ -1,0 +1,351 @@
+{
+ "events": {
+  "intro": {
+   "title": "Emberhold",
+   "text": "The sun went thin eleven months ago. Eighty of you followed the old slate railway to its end and found what the maps promised: a gorge deep enough to hide from the wind, and at the bottom of it a Furnace, built by people who guessed what was coming.\n\nIt is lit. It will not stay lit by itself. Keep it burning, keep them fed, and hold on for twenty days.",
+   "ch": [
+    {
+     "l": "Begin",
+     "h": ""
+    }
+   ]
+  },
+  "beds": {
+   "title": "Sleeping on slate",
+   "text": "{homeless} people are lying down on bare stone tonight. A carpenter named Edda speaks for them: \"We are not asking for much. Canvas would do.\"",
+   "ch": [
+    {
+     "l": "Promise beds within two days",
+     "h": "Keep it: hope up, unrest down"
+    },
+    {
+     "l": "Everyone is tired. So am I.",
+     "h": "Unrest +5"
+    }
+   ]
+  },
+  "snap": {
+   "title": "The glass is falling",
+   "text": "The mercury dropped two marks while you were looking at it. By tomorrow night it will be ten degrees colder. The Furnace can answer that, if there is coal, and if the engineers have drawn up a second firebox.",
+   "ch": [
+    {
+     "l": "Pass the word",
+     "h": ""
+    }
+   ]
+  },
+  "ward": {
+   "title": "Coughing in the dark",
+   "text": "The sick are being nursed in bunks by whoever is off shift. \"They need a proper ward,\" an engineer tells you. \"Some of them need it now.\"",
+   "ch": [
+    {
+     "l": "Promise a bed for every patient in two days",
+     "h": "Keep it: hope up, unrest down"
+    },
+    {
+     "l": "They must hold on",
+     "h": "Hope -5"
+    }
+   ]
+  },
+  "theft": {
+   "title": "Short by a sack",
+   "text": "The stores are thirty meals short. The trail of crumbs is almost funny: it ends under the bunk of a twelve-year-old called Wren, who has been feeding half the row.",
+   "ch": [
+    {
+     "l": "Let it go, and count more carefully",
+     "h": "-30 meals, hope +4"
+    },
+    {
+     "l": "Take back what is left",
+     "h": "-8 meals, hope -5, unrest +4"
+    }
+   ]
+  },
+  "chill": {
+   "title": "Ice on the blankets",
+   "text": "People are waking with frost in their hair. A crowd has gathered under the Furnace, not angry yet, just very still.",
+   "ch": [
+    {
+     "l": "Promise warm homes within two days",
+     "h": "Keep it: hope up, unrest down"
+    },
+    {
+     "l": "Burn the furniture tonight",
+     "h": "-40 timber, unrest -4"
+    },
+    {
+     "l": "Send them home",
+     "h": "Unrest +8"
+    }
+   ]
+  },
+  "gate": {
+   "title": "Lanterns on the gorge road",
+   "text": "Twenty-two people have come up the gorge road, pulling their belongings on a door. They saw your smoke from the coast. Several can barely stand.",
+   "ch": [
+    {
+     "l": "Open the gate to all of them",
+     "h": "+22 people, 6 ill. Hope +6"
+    },
+    {
+     "l": "Take only those fit to work",
+     "h": "+13 people. Hope -6"
+    },
+    {
+     "l": "We have no room",
+     "h": "Hope -14, unrest +4"
+    }
+   ]
+  },
+  "accident": {
+   "title": "Loose rock",
+   "text": "A shelf has come down behind the seam crew. Nobody is hurt, but the props are splitting. The foreman wants a day to shore it up. The Furnace wants coal.",
+   "ch": [
+    {
+     "l": "Spend timber and do it properly",
+     "h": "-50 timber"
+    },
+    {
+     "l": "Keep cutting",
+     "h": "Four are hurt. Unrest +6"
+    }
+   ]
+  },
+  "warning": {
+   "title": "The birds",
+   "text": "Every gull on the coast went over the gorge this morning, thousands of them, flying south without a sound. An old trapper watched them go. \"My grandmother had a name for this,\" she says. \"The Hollow Night. When it comes there is no weather any more. There is only the cold.\"\n\nThe engineers have checked her story against the instruments. It will reach you on the eighteenth day and be at its worst on the twentieth.",
+   "ch": [
+    {
+     "l": "Tell everyone exactly what is coming",
+     "h": "Hope falls now, and steadies later"
+    },
+    {
+     "l": "Say only that we must stock up",
+     "h": "Hope -3, unrest +5"
+    }
+   ]
+  },
+  "leavers": {
+   "title": "Packed sleds",
+   "text": "Fifteen people have loaded sleds behind the lodge. They mean to walk south after the birds. They are frightened, and they are taking food.",
+   "ch": [
+    {
+     "l": "Give them supplies and say goodbye",
+     "h": "Lose 15 people and 60 raw food"
+    },
+    {
+     "l": "Ask them, one by one, to stay",
+     "h": "Six stay home. Nine go. Hope +3"
+    },
+    {
+     "l": "Bar the gate",
+     "h": "Nobody leaves. Unrest +15"
+    }
+   ]
+  },
+  "larder": {
+   "title": "What we will eat",
+   "text": "The cooks have done the sum on the wall in chalk. When the trappers cannot go out, the city lives on what is stacked in the storehouse. They want to hear you say a number.",
+   "ch": [
+    {
+     "l": "Promise 500 meals and raw food within three days",
+     "h": "Keep it: hope up, unrest down"
+    },
+    {
+     "l": "We will manage",
+     "h": "Hope -5"
+    }
+   ]
+  },
+  "last": {
+   "title": "The last to arrive",
+   "text": "Thirty people are at the gate, all that is left of a town called Saltmarsh. \"It is right behind us,\" their leader says. \"We could hear it.\" There is time to house them, just.",
+   "ch": [
+    {
+     "l": "Bring them in",
+     "h": "+30 people, 9 ill. Hope +10"
+    },
+    {
+     "l": "Bring in the children",
+     "h": "+8 children. Hope -8"
+    },
+    {
+     "l": "Keep the gate shut",
+     "h": "Hope -18, unrest +8"
+    }
+   ]
+  },
+  "storm": {
+   "title": "The Hollow Night",
+   "text": "The horizon has gone. Where the hills were there is a wall the colour of slate, and it is not moving so much as growing.\n\nPathfinders still outside must come home now. Trapping is over. From here you live on coal, stores and stone walls until dawn on the twenty-first day.",
+   "ch": [
+    {
+     "l": "Close the gate",
+     "h": ""
+    }
+   ]
+  },
+  "collapse": {
+   "title": "Voices under the ice",
+   "text": "The frost has heaved the seam workings and three miners are cut off behind the fall. You can hear them knocking. Digging them out means sending people into the open.",
+   "ch": [
+    {
+     "l": "Dig them out",
+     "h": "Eight fall ill. Hope +10"
+    },
+    {
+     "l": "It is too cold. Seal the tunnel.",
+     "h": "Three die. Hope -12"
+    }
+   ]
+  },
+  "flue": {
+   "title": "Ice in the flue",
+   "text": "The coldest hours are here. The Furnace is choking on its own frozen breath, and somebody must climb the outside of it with a bar. A stoker called Oren has already taken off his gloves to tie the rope.",
+   "ch": [
+    {
+     "l": "Let him climb",
+     "h": "Oren will not come down. Hope +6"
+    },
+    {
+     "l": "Blast it clear with overpressure",
+     "h": "Furnace strain +45, -150 coal"
+    },
+    {
+     "l": "Leave it",
+     "h": "The Furnace runs one level weaker until dawn"
+    }
+   ]
+  },
+  "despair": {
+   "title": "Nobody came",
+   "text": "You called a meeting and nobody came. Doors are shut. The stokers went home without being told to. If you cannot give them a reason to go on within two days, there will be no city left to lead.",
+   "ch": [
+    {
+     "l": "I will find one",
+     "h": "Raise hope above 10 within 48 hours"
+    }
+   ]
+  },
+  "revolt": {
+   "title": "The crowd at your door",
+   "text": "They have brought tools. Not raised, not yet. \"Two days,\" says the woman at the front. \"Fix it in two days, or walk out of the gate and let someone else try.\"",
+   "ch": [
+    {
+     "l": "Two days",
+     "h": "Bring unrest below 88 within 48 hours"
+    }
+   ]
+  }
+ },
+ "sites": {
+  "convoy": {
+   "text": "The wagons were roped nose to tail, and the front rope has been cut. Whoever was leading left everybody else behind. The cargo is untouched.",
+   "ch": [
+    {
+     "l": "Load the sleds",
+     "h": "+90 timber, +45 steel"
+    },
+    {
+     "l": "Follow the cut rope first",
+     "h": "+60 timber, +25 steel, 5 survivors"
+    }
+   ]
+  },
+  "cabin": {
+   "text": "Fourteen people and a goat share one room. They have not spoken above a whisper in a month, for fear of bringing the snow down off the roof.",
+   "ch": [
+    {
+     "l": "Walk them home yourselves",
+     "h": "+14 people. The team returns with them"
+    },
+    {
+     "l": "Point them at the smoke",
+     "h": "+14 people, several ill"
+    }
+   ]
+  },
+  "lock": {
+   "text": "The lowest gate has split, and a whole reservoir of ice is pressing on it. What holds it shut is a machine: an automaton, eight tonnes of brass and boilerplate on four legs, with both claws set against the timbers and its fire almost out. Below it, in the drained basin, a dozen bargefolk are living in their stranded boats. They bring it coal in teacups.",
+   "ch": [
+    {
+     "l": "Feed the automaton and empty the basin first",
+     "h": "+12 people. The automaton walks home in 14 hours"
+    },
+    {
+     "l": "Call the automaton away while it can still walk",
+     "h": "The automaton is home in 6 hours. The gate will not hold. Hope -5"
+    }
+   ]
+  },
+  "whalery": {
+   "text": "The racks are full of smoked meat and the last log entry is a recipe. Blubber lamps still hang in the sheds. A crew of ten could keep this place working.",
+   "ch": [
+    {
+     "l": "Take what the sleds can carry",
+     "h": "+120 raw food. Outpost site: 34 raw food a day"
+    }
+   ]
+  },
+  "pit": {
+   "text": "The cage still runs. Someone has chalked a tally of days beside the shaft, and next to the final mark, neatly, \"Left the lamps trimmed for you.\"",
+   "ch": [
+    {
+     "l": "Fill the sleds",
+     "h": "+200 coal. Outpost site: 260 coal a day"
+    }
+   ]
+  },
+  "freighter": {
+   "text": "The Merrow sits upright on the ice as if in dry dock. Her hold is full of steel plate. Her engine still has a sound pressure heart, bolted deep in the frame.",
+   "ch": [
+    {
+     "l": "Cut the heart out",
+     "h": "+1 pressure heart, +40 steel"
+    },
+    {
+     "l": "Strip the hold",
+     "h": "+150 steel"
+    }
+   ]
+  },
+  "mast": {
+   "text": "The observer left her instruments running and her notebooks squared on the desk. The last ten pages are one long falling line.",
+   "ch": [
+    {
+     "l": "Copy everything",
+     "h": "Reveals the full forecast"
+    }
+   ]
+  },
+  "orchard": {
+   "text": "Iron trees, hundreds of them, in rows down to the sea. When lightning strikes one, a workshop under the roots hums and presses out a single pressure heart. The gardeners left eleven chairs around a table and a kettle on the hob.",
+   "ch": [
+    {
+     "l": "Take the two hearts on the bench",
+     "h": "+2 pressure hearts. Outpost site: 1 heart a day"
+    }
+   ]
+  },
+  "kilnstead": {
+   "text": "They had a bigger Furnace than yours, and more coal. The furnace doors are welded shut from the inside. On the wall of the square, in letters a metre high: WE STOPPED TAKING TURNS.",
+   "ch": [
+    {
+     "l": "Bring home what they left",
+     "h": "+2 pressure hearts, +80 steel. Hope -6"
+    },
+    {
+     "l": "Bring home the words as well",
+     "h": "+1 pressure heart. Hope +5, unrest -8"
+    }
+   ]
+  }
+ },
+ "promises": {
+  "roofs": "a bed for everyone",
+  "warm": "no home left cold",
+  "medic": "a bed for every patient",
+  "stores": "500 meals and raw food in store"
+ }
+}

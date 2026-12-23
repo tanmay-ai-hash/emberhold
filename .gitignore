@@ -1,0 +1,19 @@
+# Godot's local cache, rebuilt on first start
+.godot/
+*.tmp
+
+# Downloaded programs and source assets (see docs/BUILDING.md)
+/godot/
+/tools/
+
+# Output of the asset and filming tools
+/game/work/
+/game/shots/
+/game/website/
+
+# Python and system files
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+desktop.ini
