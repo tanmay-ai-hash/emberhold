@@ -4,7 +4,9 @@
 
 Emberhold is a playable prototype of a 3D city-survival game set at the bottom of a frozen gorge. It is a personal learning project, inspired by Frostpunk and built by directing AI tools.
 
-![The city around its furnace at dusk](docs/media/screenshots/07_city_at_dusk.jpg)
+[![Moving preview of the city by day, at night and in the storm](docs/media/trailer/preview.webp)](docs/media/trailer/emberhold_trailer_4k.mp4)
+
+**[Get the 4K trailer](docs/media/trailer/emberhold_trailer_4k.mp4)** (27 seconds, no sound, 65 MB)
 
 > **Built with AI, openly.** I came up with the idea, set the scope, made the concept renders, judged the results and sent work back. Claude Code wrote the code. I did not hand-code this game. [Read how it was made](docs/HOW_IT_WAS_MADE.md).
 
@@ -23,6 +25,10 @@ There are 24 buildings, 31 technologies, 22 laws and 9 expedition sites.
 
 ## Screenshots
 
+| The city at dusk | The city by day |
+| --- | --- |
+| ![The city around its furnace at dusk](docs/media/screenshots/07_city_at_dusk.jpg) | ![The city in daylight](docs/media/screenshots/01_city_by_day.jpg) |
+
 | The automaton | A fire at night |
 | --- | --- |
 | ![A four-legged machine beside the furnace](docs/media/screenshots/02_automaton.jpg) | ![Three people around a fire at night](docs/media/screenshots/03_night_fire.jpg) |
@@ -35,7 +41,7 @@ There are 24 buildings, 31 technologies, 22 laws and 9 expedition sites.
 | --- | --- |
 | ![The city on day 17 with resources, hope and news on screen](docs/media/interface/city_day17.webp) | ![A map of expedition sites](docs/media/interface/frontier_map.webp) |
 
-The scenery pictures were rendered from the game in 4K, without the interface and with some shots brightened. The last two show normal play. There are more in [docs/media](docs/media).
+The trailer and scenery pictures were rendered from the game in 4K, without the interface and with some shots brightened. The last two show normal play. There are more in [docs/media](docs/media).
 
 ## Play it
 
@@ -76,7 +82,7 @@ This is a prototype. All twenty days can be played from start to finish, but it 
 | Who or what | What it did |
 | --- | --- |
 | Me | Idea, scope, creative direction, concept renders, feedback, playtesting, decisions |
-| Claude Code (Claude Opus 5.6) | Planning, code, shaders, Blender scripts, story text, interface, sound, tests |
+| Claude Code (Claude Opus 5.6) | Planning, code, shaders, Blender scripts, story text, interface, sound, tests, trailer |
 | Google Gemini (Nano Banana 3) | Concept renders, from my prompts. Small parts are used as textures |
 | Blender 5.3.1 | Characters, clothing, animation and props, through scripts |
 | Godot 4.8 | Game engine |
@@ -98,7 +104,7 @@ To run the tests or rebuild the art, see [Testing and rebuilding](docs/BUILDING.
 | --- | --- |
 | `game/` | The 3D game, as a Godot project |
 | `prototype-2d/` | The first version, in plain HTML and JavaScript |
-| `docs/` | How it was made, how to test and rebuild it, the original plan, and pictures |
+| `docs/` | How it was made, how to test and rebuild it, the original plan, pictures and the trailer |
 | `Play Emberhold.bat` | Starts the game |
 | `CREDITS.md` | Third-party art and its licences |
 | `CLAUDE.md` | The instruction file Claude Code worked from |
